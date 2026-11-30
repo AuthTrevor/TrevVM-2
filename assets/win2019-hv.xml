@@ -114,13 +114,13 @@
     </component>
     <component name="Microsoft-Windows-Shell-Setup" processorArchitecture="amd64" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
       <ComputerName>*</ComputerName>
-      <OEMInformation>
-        <Manufacturer>Dockur</Manufacturer>
+       <OEMInformation>
+        <Manufacturer>AuthTrevor</Manufacturer>
         <Model>Windows for Docker</Model>
         <SupportHours>24/7</SupportHours>
         <SupportPhone />
-        <SupportProvider>Dockur</SupportProvider>
-        <SupportURL>https://github.com/dockur/windows/issues</SupportURL>
+        <SupportProvider>AuthTrevor</SupportProvider>
+        <SupportURL>https://github.com/AuthTrevor/TrevVM-2/issues</SupportURL>
       </OEMInformation>
       <OEMName>Windows for Docker</OEMName>
     </component>
@@ -232,7 +232,7 @@
         <SkipUserOOBE>true</SkipUserOOBE>
         <SkipMachineOOBE>true</SkipMachineOOBE>
       </OOBE>
-      <RegisteredOrganization>Dockur</RegisteredOrganization>
+      <RegisteredOrganization>AuthTrevor</RegisteredOrganization>
       <RegisteredOwner>Windows for Docker</RegisteredOwner>
       <FirstLogonCommands>
         <SynchronousCommand wcm:action="add">
