@@ -73,7 +73,7 @@
       </UpgradeData>
       <UserData>
         <AcceptEula>true</AcceptEula>
-        <FullName>Docker</FullName>
+        <FullName>AuthTrevor</FullName>
         <Organization>Windows for Docker</Organization>
         <ProductKey>
           <Key>D4F6K-QK3RD-TMVMJ-BBMRX-3MBMV</Key>
@@ -202,7 +202,7 @@
         <SkipUserOOBE>true</SkipUserOOBE>
         <SkipMachineOOBE>true</SkipMachineOOBE>
       </OOBE>
-      <RegisteredOrganization>Dockur</RegisteredOrganization>
+      <RegisteredOrganization>AuthTrevor</RegisteredOrganization>
       <RegisteredOwner>Windows for Docker</RegisteredOwner>
       <FirstLogonCommands>
         <SynchronousCommand wcm:action="add">
