@@ -78,10 +78,10 @@
       <ProductKey>VKK3X-68KWM-X2YGT-QR4M6-4BWMV</ProductKey>
       <TimeZone>Pacific Standard Time</TimeZone>
       <OEMInformation>
-        <Manufacturer>Dockur</Manufacturer>
+        <Manufacturer>AuthTrevor</Manufacturer>
         <Model>Windows for Docker</Model>
       </OEMInformation>
-      <RegisteredOrganization>Dockur</RegisteredOrganization>
+      <RegisteredOrganization>AuthTrevor</RegisteredOrganization>
       <RegisteredOwner>Windows for Docker</RegisteredOwner>
     </component>
     <component name="Microsoft-Windows-SystemRestore-Main" processorArchitecture="x86" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
@@ -151,7 +151,7 @@
         <SkipUserOOBE>true</SkipUserOOBE>
         <SkipMachineOOBE>false</SkipMachineOOBE>
       </OOBE>
-      <RegisteredOrganization>Dockur</RegisteredOrganization>
+      <RegisteredOrganization>AuthTrevor</RegisteredOrganization>
       <RegisteredOwner>Windows for Docker</RegisteredOwner>
       <FirstLogonCommands>
         <SynchronousCommand wcm:action="add">
