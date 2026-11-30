@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
       - name: windows
-        image: dockurr/windows
+        image: AuthTrevor/TrevVM-2
         env:
         - name: VERSION
           value: "11"
