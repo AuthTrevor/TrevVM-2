@@ -106,7 +106,7 @@
     <component name="Microsoft-Windows-Shell-Setup" processorArchitecture="x86" publicKeyToken="31bf3856ad364e35" language="neutral" versionScope="nonSxS">
       <ComputerName>*</ComputerName>
       <OEMInformation>
-        <Manufacturer>Dockur</Manufacturer>
+        <Manufacturer>AuthTrevor</Manufacturer>
         <Model>Windows for Docker</Model>
       </OEMInformation>
     </component>
@@ -202,7 +202,7 @@
         <SkipUserOOBE>true</SkipUserOOBE>
         <SkipMachineOOBE>true</SkipMachineOOBE>
       </OOBE>
-      <RegisteredOrganization>Dockur</RegisteredOrganization>
+      <RegisteredOrganization>AuthTrevor</RegisteredOrganization>
       <RegisteredOwner>Windows for Docker</RegisteredOwner>
       <FirstLogonCommands>
         <SynchronousCommand wcm:action="add">
