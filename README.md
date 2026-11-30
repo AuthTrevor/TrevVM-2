@@ -1,6 +1,6 @@
 <h1 align="center">TrevVM - Windows Support<br />
 <div align="center">
-<a href="https://github.com/dockur/windows"><img src="https://github.com/dockur/windows/raw/master/.github/logo.png" title="Logo" style="max-width:100%;" width="96" /></a>
+<a href="https://github.com/AuthTrevor/TrevVM-2"><img src="https://github.com/AuthTrevor/TrevVM-2/raw/master/.github/logo.png" title="Logo" style="max-width:100%;" width="96" /></a>
 </div>
 <div align="center">
 
